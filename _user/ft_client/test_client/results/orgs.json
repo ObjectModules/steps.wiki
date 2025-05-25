@@ -65,57 +65,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 0,
+    "spin": "0 blue_0",
     "key1": [
       {
         "name": "maps",
-        "spin": 1
+        "spin": "1 blue_1"
       },
       {
         "name": "feed",
-        "spin": 2
+        "spin": "2 blue_2"
       },
       {
         "name": "lexer",
-        "spin": 3
+        "spin": "3 blue_3"
       },
       {
         "name": "parser",
-        "spin": 4
+        "spin": "4 blue_4"
       },
       {
         "name": "syntax",
-        "spin": 5
+        "spin": "5 purple_5"
       },
       {
         "name": "grammar",
-        "spin": 6
+        "spin": "6 purple_0"
       }
     ],
     "key2": [
       {
         "name": "artifacts",
-        "spin": 7
+        "spin": "7 red_1"
       },
       {
         "name": "attribute",
-        "spin": 8
+        "spin": "8 red_2"
       },
       {
         "name": "method",
-        "spin": 9
+        "spin": "9 red_3"
       },
       {
         "name": "model",
-        "spin": 10
+        "spin": "10 red_4"
       },
       {
         "name": "trace",
-        "spin": 11
+        "spin": "11 yellow_5"
       },
       {
         "name": "track",
-        "spin": 12
+        "spin": "12 yellow_0"
       }
     ]
   },
@@ -185,57 +185,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 13,
+    "spin": "13 green_1",
     "key1": [
       {
         "name": "maps",
-        "spin": 14
+        "spin": "14 green_2"
       },
       {
         "name": "feed",
-        "spin": 15
+        "spin": "15 green_3"
       },
       {
         "name": "lexer",
-        "spin": 16
+        "spin": "16 green_4"
       },
       {
         "name": "parser",
-        "spin": 17
+        "spin": "17 cyan_5"
       },
       {
         "name": "syntax",
-        "spin": 18
+        "spin": "18 cyan_0"
       },
       {
         "name": "grammar",
-        "spin": 19
+        "spin": "19 blue_1"
       }
     ],
     "key2": [
       {
         "name": "primify",
-        "spin": 20
+        "spin": "20 blue_2"
       },
       {
         "name": "corpus",
-        "spin": 21
+        "spin": "21 blue_3"
       },
       {
         "name": "depot",
-        "spin": 22
+        "spin": "22 blue_4"
       },
       {
         "name": "build",
-        "spin": 23
+        "spin": "23 purple_5"
       },
       {
         "name": "factory",
-        "spin": 24
+        "spin": "24 purple_0"
       },
       {
         "name": "headings",
-        "spin": 25
+        "spin": "25 purple_1"
       }
     ]
   },
@@ -273,7 +273,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 69565,
+    "disk_usage": 69664,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -305,57 +305,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 26,
+    "spin": "26 purple_2",
     "key1": [
       {
         "name": "maps",
-        "spin": 27
+        "spin": "27 purple_3"
       },
       {
         "name": "feed",
-        "spin": 28
+        "spin": "28 purple_4"
       },
       {
         "name": "lexer",
-        "spin": 29
+        "spin": "29 blue_5"
       },
       {
         "name": "parser",
-        "spin": 30
+        "spin": "30 blue_0"
       },
       {
         "name": "syntax",
-        "spin": 31
+        "spin": "31 cyan_1"
       },
       {
         "name": "grammar",
-        "spin": 32
+        "spin": "32 cyan_2"
       }
     ],
     "key2": [
       {
         "name": "rapidjson",
-        "spin": 33
+        "spin": "33 cyan_3"
       },
       {
         "name": "ventoy",
-        "spin": 34
+        "spin": "34 cyan_4"
       },
       {
         "name": "magisk",
-        "spin": 35
+        "spin": "35 cyan_5"
       },
       {
         "name": "duckdb",
-        "spin": 36
+        "spin": "36 cyan_0"
       },
       {
         "name": "ci",
-        "spin": 37
+        "spin": "37 blue_1"
       },
       {
         "name": "templates",
-        "spin": 38
+        "spin": "38 blue_2"
       }
     ]
   },
@@ -393,7 +393,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 144948,
+    "disk_usage": 145139,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -425,57 +425,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 39,
+    "spin": "39 blue_3",
     "key1": [
       {
         "name": "maps",
-        "spin": 40
+        "spin": "40 blue_4"
       },
       {
         "name": "feed",
-        "spin": 41
+        "spin": "41 purple_5"
       },
       {
         "name": "lexer",
-        "spin": 42
+        "spin": "42 purple_0"
       },
       {
         "name": "parser",
-        "spin": 43
+        "spin": "43 red_1"
       },
       {
         "name": "syntax",
-        "spin": 44
+        "spin": "44 red_2"
       },
       {
         "name": "grammar",
-        "spin": 45
+        "spin": "45 red_3"
       }
     ],
     "key2": [
       {
         "name": "falcon",
-        "spin": 46
+        "spin": "46 red_4"
       },
       {
         "name": "webpack",
-        "spin": 47
+        "spin": "47 yellow_5"
       },
       {
         "name": "wikibox",
-        "spin": 48
+        "spin": "48 yellow_0"
       },
       {
         "name": "transparency",
-        "spin": 49
+        "spin": "49 yellow_1"
       },
       {
         "name": "flavio",
-        "spin": 50
+        "spin": "50 yellow_2"
       },
       {
         "name": "ta-lib",
-        "spin": 51
+        "spin": "51 yellow_3"
       }
     ]
   },
@@ -545,57 +545,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 52,
+    "spin": "52 yellow_4",
     "key1": [
       {
         "name": "maps",
-        "spin": 53
+        "spin": "53 red_5"
       },
       {
         "name": "feed",
-        "spin": 54
+        "spin": "54 red_0"
       },
       {
         "name": "lexer",
-        "spin": 55
+        "spin": "55 red_1"
       },
       {
         "name": "parser",
-        "spin": 56
+        "spin": "56 red_2"
       },
       {
         "name": "syntax",
-        "spin": 57
+        "spin": "57 red_3"
       },
       {
         "name": "grammar",
-        "spin": 58
+        "spin": "58 red_4"
       }
     ],
     "key2": [
       {
         "name": "flakes",
-        "spin": 59
+        "spin": "59 yellow_5"
       },
       {
         "name": "jsonix",
-        "spin": 60
+        "spin": "60 yellow_0"
       },
       {
         "name": "lanyon",
-        "spin": 61
+        "spin": "61 green_1"
       },
       {
         "name": "wiki",
-        "spin": 62
+        "spin": "62 green_2"
       },
       {
         "name": "wikitemplate",
-        "spin": 63
+        "spin": "63 green_3"
       },
       {
         "name": "progit",
-        "spin": 64
+        "spin": "64 green_4"
       }
     ]
   },
@@ -665,57 +665,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 65,
+    "spin": "65 green_5",
     "key1": [
       {
         "name": "maps",
-        "spin": 66
+        "spin": "66 green_0"
       },
       {
         "name": "feed",
-        "spin": 67
+        "spin": "67 yellow_1"
       },
       {
         "name": "lexer",
-        "spin": 68
+        "spin": "68 yellow_2"
       },
       {
         "name": "parser",
-        "spin": 69
+        "spin": "69 yellow_3"
       },
       {
         "name": "syntax",
-        "spin": 70
+        "spin": "70 yellow_4"
       },
       {
         "name": "grammar",
-        "spin": 71
+        "spin": "71 red_5"
       }
     ],
     "key2": [
       {
         "name": "ccxt",
-        "spin": 72
+        "spin": "72 red_0"
       },
       {
         "name": "superalgos",
-        "spin": 73
+        "spin": "73 purple_1"
       },
       {
         "name": "indodax",
-        "spin": 74
+        "spin": "74 purple_2"
       },
       {
         "name": "advance",
-        "spin": 75
+        "spin": "75 purple_3"
       },
       {
         "name": "core",
-        "spin": 76
+        "spin": "76 purple_4"
       },
       {
         "name": "freqtrade",
-        "spin": 77
+        "spin": "77 purple_5"
       }
     ]
   },
@@ -753,7 +753,7 @@
     "total_private_repos": 15,
     "owned_private_repos": 14,
     "private_gists": 0,
-    "disk_usage": 380144,
+    "disk_usage": 380244,
     "collaborators": 2,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -785,57 +785,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 78,
+    "spin": "78 purple_0",
     "key1": [
       {
         "name": "maps",
-        "spin": 79
+        "spin": "79 red_1"
       },
       {
         "name": "feed",
-        "spin": 80
+        "spin": "80 red_2"
       },
       {
         "name": "lexer",
-        "spin": 81
+        "spin": "81 red_3"
       },
       {
         "name": "parser",
-        "spin": 82
+        "spin": "82 red_4"
       },
       {
         "name": "syntax",
-        "spin": 83
+        "spin": "83 yellow_5"
       },
       {
         "name": "grammar",
-        "spin": 84
+        "spin": "84 yellow_0"
       }
     ],
     "key2": [
       {
         "name": "flowchart",
-        "spin": 85
+        "spin": "85 yellow_1"
       },
       {
         "name": "sequence",
-        "spin": 86
+        "spin": "86 yellow_2"
       },
       {
         "name": "tree",
-        "spin": 87
+        "spin": "87 yellow_3"
       },
       {
         "name": "route",
-        "spin": 88
+        "spin": "88 yellow_4"
       },
       {
         "name": "channel",
-        "spin": 89
+        "spin": "89 red_5"
       },
       {
         "name": "skema",
-        "spin": 90
+        "spin": "90 red_0"
       }
     ]
   },
@@ -905,57 +905,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 91,
+    "spin": "91 red_1",
     "key1": [
       {
         "name": "maps",
-        "spin": 92
+        "spin": "92 red_2"
       },
       {
         "name": "feed",
-        "spin": 93
+        "spin": "93 red_3"
       },
       {
         "name": "lexer",
-        "spin": 94
+        "spin": "94 red_4"
       },
       {
         "name": "parser",
-        "spin": 95
+        "spin": "95 red_5"
       },
       {
         "name": "syntax",
-        "spin": 96
+        "spin": "96 red_0"
       },
       {
         "name": "grammar",
-        "spin": 97
+        "spin": "97 purple_1"
       }
     ],
     "key2": [
       {
         "name": "collab",
-        "spin": 98
+        "spin": "98 purple_2"
       },
       {
         "name": "now",
-        "spin": 99
+        "spin": "99 purple_3"
       },
       {
         "name": "wheel",
-        "spin": 100
+        "spin": "100 purple_4"
       },
       {
         "name": "prefixfree",
-        "spin": 101
+        "spin": "101 blue_5"
       },
       {
         "name": "slick",
-        "spin": 102
+        "spin": "102 blue_0"
       },
       {
         "name": "query",
-        "spin": 103
+        "spin": "103 cyan_1"
       }
     ]
   },
@@ -993,7 +993,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 110980,
+    "disk_usage": 111563,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "read",
@@ -1025,57 +1025,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 104,
+    "spin": "104 cyan_2",
     "key1": [
       {
         "name": "maps",
-        "spin": 105
+        "spin": "105 cyan_3"
       },
       {
         "name": "feed",
-        "spin": 106
+        "spin": "106 cyan_4"
       },
       {
         "name": "lexer",
-        "spin": 107
+        "spin": "107 green_5"
       },
       {
         "name": "parser",
-        "spin": 108
+        "spin": "108 green_0"
       },
       {
         "name": "syntax",
-        "spin": 109
+        "spin": "109 yellow_1"
       },
       {
         "name": "grammar",
-        "spin": 110
+        "spin": "110 yellow_2"
       }
     ],
     "key2": [
       {
         "name": "steps",
-        "spin": 111
+        "spin": "111 yellow_3"
       },
       {
         "name": "bash",
-        "spin": 112
+        "spin": "112 yellow_4"
       },
       {
         "name": "store",
-        "spin": 113
+        "spin": "113 red_5"
       },
       {
         "name": "gtm",
-        "spin": 114
+        "spin": "114 red_0"
       },
       {
         "name": "jekyll",
-        "spin": 115
+        "spin": "115 red_1"
       },
       {
         "name": "alzheimer",
-        "spin": 116
+        "spin": "116 red_2"
       }
     ]
   },
@@ -1145,57 +1145,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 117,
+    "spin": "117 red_3",
     "key1": [
       {
         "name": "maps",
-        "spin": 118
+        "spin": "118 red_4"
       },
       {
         "name": "feed",
-        "spin": 119
+        "spin": "119 red_5"
       },
       {
         "name": "lexer",
-        "spin": 120
+        "spin": "120 red_0"
       },
       {
         "name": "parser",
-        "spin": 121
+        "spin": "121 red_1"
       },
       {
         "name": "syntax",
-        "spin": 122
+        "spin": "122 red_2"
       },
       {
         "name": "grammar",
-        "spin": 123
+        "spin": "123 red_3"
       }
     ],
     "key2": [
       {
         "name": "boulder",
-        "spin": 124
+        "spin": "124 red_4"
       },
       {
         "name": "imdisk",
-        "spin": 125
+        "spin": "125 red_5"
       },
       {
         "name": "liquid",
-        "spin": 126
+        "spin": "126 red_0"
       },
       {
         "name": "jib",
-        "spin": 127
+        "spin": "127 purple_1"
       },
       {
         "name": "cerbot",
-        "spin": 128
+        "spin": "128 purple_2"
       },
       {
         "name": "raphael",
-        "spin": 129
+        "spin": "129 purple_3"
       }
     ]
   },
@@ -1265,57 +1265,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 130,
+    "spin": "130 purple_4",
     "key1": [
       {
         "name": "maps",
-        "spin": 131
+        "spin": "131 blue_5"
       },
       {
         "name": "feed",
-        "spin": 132
+        "spin": "132 blue_0"
       },
       {
         "name": "lexer",
-        "spin": 133
+        "spin": "133 blue_1"
       },
       {
         "name": "parser",
-        "spin": 134
+        "spin": "134 blue_2"
       },
       {
         "name": "syntax",
-        "spin": 135
+        "spin": "135 blue_3"
       },
       {
         "name": "grammar",
-        "spin": 136
+        "spin": "136 blue_4"
       }
     ],
     "key2": [
       {
         "name": "ohmyzsh",
-        "spin": 137
+        "spin": "137 purple_5"
       },
       {
         "name": "grub",
-        "spin": 138
+        "spin": "138 purple_0"
       },
       {
         "name": "scrapy",
-        "spin": 139
+        "spin": "139 red_1"
       },
       {
         "name": "screen",
-        "spin": 140
+        "spin": "140 red_2"
       },
       {
         "name": "wpt",
-        "spin": 141
+        "spin": "141 red_3"
       },
       {
         "name": "slickmap",
-        "spin": 142
+        "spin": "142 red_4"
       }
     ]
   },
@@ -1385,57 +1385,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 143,
+    "spin": "143 red_5",
     "key1": [
       {
         "name": "maps",
-        "spin": 144
+        "spin": "144 red_0"
       },
       {
         "name": "feed",
-        "spin": 145
+        "spin": "145 red_1"
       },
       {
         "name": "lexer",
-        "spin": 146
+        "spin": "146 red_2"
       },
       {
         "name": "parser",
-        "spin": 147
+        "spin": "147 red_3"
       },
       {
         "name": "syntax",
-        "spin": 148
+        "spin": "148 red_4"
       },
       {
         "name": "grammar",
-        "spin": 149
+        "spin": "149 yellow_5"
       }
     ],
     "key2": [
       {
         "name": "openoffice",
-        "spin": 150
+        "spin": "150 yellow_0"
       },
       {
         "name": "mtkimg",
-        "spin": 151
+        "spin": "151 green_1"
       },
       {
         "name": "ace",
-        "spin": 152
+        "spin": "152 green_2"
       },
       {
         "name": "buildozer",
-        "spin": 153
+        "spin": "153 green_3"
       },
       {
         "name": "firadisk",
-        "spin": 154
+        "spin": "154 green_4"
       },
       {
         "name": "underscore",
-        "spin": 155
+        "spin": "155 green_5"
       }
     ]
   },
@@ -1505,57 +1505,57 @@
     "secret_scanning_push_protection_custom_link_enabled": false,
     "secret_scanning_push_protection_custom_link": null,
     "secret_scanning_validity_checks_enabled": false,
-    "spin": 156,
+    "spin": "156 green_0",
     "key1": [
       {
         "name": "maps",
-        "spin": 157
+        "spin": "157 yellow_1"
       },
       {
         "name": "feed",
-        "spin": 158
+        "spin": "158 yellow_2"
       },
       {
         "name": "lexer",
-        "spin": 159
+        "spin": "159 yellow_3"
       },
       {
         "name": "parser",
-        "spin": 160
+        "spin": "160 yellow_4"
       },
       {
         "name": "syntax",
-        "spin": 161
+        "spin": "161 yellow_5"
       },
       {
         "name": "grammar",
-        "spin": 162
+        "spin": "162 yellow_0"
       }
     ],
     "key2": [
       {
         "name": "pysme",
-        "spin": 163
+        "spin": "163 green_1"
       },
       {
         "name": "numqi",
-        "spin": 164
+        "spin": "164 green_2"
       },
       {
         "name": "pyrate",
-        "spin": 165
+        "spin": "165 green_3"
       },
       {
         "name": "nthmc",
-        "spin": 166
+        "spin": "166 green_4"
       },
       {
         "name": "spectral",
-        "spin": 167
+        "spin": "167 cyan_5"
       },
       {
         "name": "algorithms",
-        "spin": 168
+        "spin": "168 cyan_0"
       }
     ]
   }
